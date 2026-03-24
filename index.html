@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L’ahairmpress | High-End Natural Hair Luxury & Growth Sanctuary</title>
+    <meta name="description" content="L’ahairmpress is a premium natural hair sanctuary specializing in healthy hair growth, protective styling, and bridal artistry. Experience the sovereignty of your crown.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lahairmpress.com/">
+    <meta property="og:title" content="L’ahairmpress | The Sovereignty of Your Crown">
+    <meta property="og:description" content="A sanctuary where ancestral wisdom meets modern opulence. Premium natural hair care and styling.">
+    <meta property="og:image" content="https://r2-bucket.flowith.net/f/6c6e07813c0d1660/luxury_natural_hair_fashion_portrait_index_0.jpeg">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Model Viewer CDN -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#F9F6F2] text-[#3C2A21] selection:bg-[#D4AF37] selection:text-white overflow-x-hidden">
+
+    <!-- Sticky Navbar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-700 py-6 px-6 lg:px-12 flex justify-between items-center">
+        <div class="flex items-center gap-4">
+            <!-- 3D Logo Integrated in Header -->
+            <div class="w-12 h-12 lg:w-16 lg:h-16">
+                <model-viewer 
+                    src="./lg1.jpg" 
+                    alt="L’ahairmpress 3D Logo"
+                    auto-rotate 
+                    camera-controls 
+                    disable-zoom
+                    disable-tap
+                    interaction-prompt="none"
+                    style="width: 100%; height: 100%; --poster-color: transparent;"
+                    shadow-intensity="1">
+                </model-viewer>
+            </div>
+            <div class="text-xl lg:text-2xl font-serif font-bold tracking-widest uppercase text-[#3C2A21]">L’ahairmpress</div>
+        </div>
+        
+        <div class="hidden md:flex space-x-10 items-center font-sans text-[10px] uppercase tracking-[0.3em] font-medium">
+            <a href="#about" class="nav-link hover:text-[#D4AF37] transition-colors">About</a>
+            <a href="#services" class="nav-link hover:text-[#D4AF37] transition-colors">Services</a>
+            <a href="#products" class="nav-link hover:text-[#D4AF37] transition-colors">Shop</a>
+            <a href="#" class="btn-gold-outline px-6 py-3 border border-[#D4AF37] text-[#D4AF37] hover:bg-[#D4AF37] hover:text-white transition-all duration-300">Book Now</a>
+        </div>
+
+        <button class="md:hidden text-[#3C2A21]">
+            <i data-lucide="menu"></i>
+        </button>
+    </nav>
+
+    <!-- Persistent Desktop Booking Sidebar -->
+    <div class="hidden lg:flex fixed right-0 top-1/2 -rotate-90 origin-right translate-x-[-20px] z-40">
+        <a href="#" class="bg-[#D4AF37] text-white px-8 py-3 text-[10px] uppercase tracking-[0.4em] font-bold shadow-2xl hover:bg-[#3C2A21] transition-all duration-500">Book Ritual</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="hero" class="relative h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0 hero-parallax">
+            <img src="https://r2-bucket.flowith.net/f/6c6e07813c0d1660/luxury_natural_hair_fashion_portrait_index_0.jpeg" 
+                 class="w-full h-full object-cover scale-110 brightness-75" alt="Natural Hair Luxury">
+            <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/30 to-transparent"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-3xl text-white">
+                <div class="overflow-hidden mb-6">
+                    <span class="inline-block py-1 px-4 border border-[#D4AF37] text-[#D4AF37] text-[10px] tracking-[0.4em] uppercase fade-up">The Sovereignty of Your Crown</span>
+                </div>
+                <h1 class="text-6xl lg:text-9xl font-serif mb-8 leading-none fade-up">Your Natural <br><span class="italic text-[#D4AF37]">Hair Priority</span></h1>
+                <p class="text-lg lg:text-xl font-light mb-12 text-stone-300 max-w-lg leading-relaxed fade-up">We specialize in healthy hair growth and protective styling, treating every strand as a sacred ritual.</p>
+                <div class="flex flex-col sm:flex-row gap-6 fade-up">
+                    <a href="#" class="bg-[#D4AF37] hover:bg-white hover:text-[#3C2A21] text-white px-10 py-5 transition-all duration-500 uppercase tracking-[0.3em] text-xs text-center shadow-xl">Book Appointment</a>
+                    <a href="#services" class="group flex items-center justify-center gap-4 px-10 py-5 border border-white/30 hover:border-white transition-all duration-500 uppercase tracking-[0.3em] text-xs text-center">
+                        View Services
+                        <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-2 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/50 flex flex-col items-center gap-2">
+            <span class="text-[10px] uppercase tracking-[0.3em]">Explore</span>
+            <div class="w-[1px] h-12 bg-gradient-to-b from-[#D4AF37] to-transparent"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 bg-[#F9F6F2] overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="reveal-image-container relative">
+                    <div class="reveal-image overflow-hidden aspect-[4/5]">
+                        <img src="https://r2-bucket.flowith.net/f/8c74c92845830def/luxury_hair_treatment_spa_scene_index_2.jpeg" alt="Salon Interior" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -bottom-10 -left-10 w-64 h-64 border border-[#D4AF37]/30 -z-10 hidden lg:block"></div>
+                </div>
+                <div class="space-y-10">
+                    <h2 class="text-5xl lg:text-6xl font-serif leading-tight scroll-reveal">L’ahairmpress <br><span class="italic">Story.</span></h2>
+                    <div class="luxury-line-small"></div>
+                    <div class="space-y-6 text-lg leading-relaxed text-stone-600 font-light scroll-reveal">
+                        <p>L’ahairmpress is a natural hair salon focused on hair care and protective styling. We help you grow, protect, and love your natural hair through mindful rituals and expert artistry.</p>
+                        <p>Our philosophy is rooted in the <strong>Sovereignty of Growth</strong>. We move beyond superficial styling to prioritize the biological health of your hair, empowering every woman to embrace her texture with unapologetic confidence.</p>
+                    </div>
+                    <button class="group flex items-center gap-6 text-xs uppercase tracking-[0.4em] font-bold text-[#3C2A21] scroll-reveal">
+                        Our Mission 
+                        <span class="relative w-12 h-[1px] bg-[#3C2A21] group-hover:w-20 transition-all duration-500 after:content-[''] after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 after:w-2 after:h-2 after:border-t after:border-r after:border-[#3C2A21] after:rotate-45"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-32 bg-stone-50 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-24 max-w-2xl mx-auto">
+                <h2 class="text-5xl lg:text-6xl font-serif mb-6 scroll-reveal">Bespoke Rituals</h2>
+                <div class="w-24 h-[1px] bg-[#D4AF37] mx-auto mb-6"></div>
+                <p class="text-stone-500 uppercase tracking-[0.3em] text-[10px] scroll-reveal">Curated Services for Health & Architectural Grace</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="services-grid">
+                <!-- Injected via script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Selection (Before/After) -->
+    <!-- <section id="gallery" class="py-32 bg-[#3C2A21] text-white">
+        <div class="container mx-auto px-6 text-center mb-20">
+            <h2 class="text-5xl font-serif leading-tight scroll-reveal">Transformative <span class="italic text-[#D4AF37]">Artistry</span></h2>
+        </div>
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="ba-slider-container group cursor-ew-resize">
+                    <div class="ba-image-before">
+                        <img src="./Before.png" alt="Before Treatment">
+                        <span class="absolute top-6 left-6 text-[10px] uppercase tracking-widest bg-black/60 px-4 py-2 backdrop-blur-md border border-white/20">Before Ritual</span>
+                    </div>
+                    <div class="ba-image-after">
+                        <img src="./After.png" alt="After Treatment">
+                        <span class="absolute top-6 right-6 text-[10px] uppercase tracking-widest bg-[#D4AF37]/80 px-4 py-2 backdrop-blur-md">After Transformation</span>
+                    </div>
+                    <div class="ba-handle">
+                        <div class="ba-line"></div>
+                        <div class="ba-circle"><i data-lucide="arrow-left-right" class="w-4 h-4 text-[#3C2A21]"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+-->
+    
+    <!-- Products Showcase -->
+     <!-- <section id="products" class="py-32">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+                <div class="max-w-xl">
+                    <h2 class="text-5xl lg:text-6xl font-serif mb-6 scroll-reveal">Luxe Shop</h2>
+                    <p class="text-stone-500 font-light scroll-reveal">Premium collections curated for the modern empress.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10" id="products-grid">
+                 Injected via script.js 
+            </div>
+        </div>
+    </section>
+
+    -->
+
+    <!-- Testimonials Section -->
+    <section id="reviews" class="py-32 bg-[#3C2A21] relative">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16">
+                    <i data-lucide="quote" class="mx-auto mb-8 text-[#D4AF37] w-12 h-12 opacity-50"></i>
+                    <h2 class="text-4xl lg:text-5xl font-serif text-white scroll-reveal">Client Reflections</h2>
+                </div>
+                
+                <div id="testimonial-slider" class="relative min-h-[300px] flex items-center justify-center scroll-reveal">
+                    <!-- Dynamic Testimonials -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking CTA -->
+    <section class="py-40 bg-[#F9F6F2] relative overflow-hidden">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl lg:text-7xl font-serif mb-10 reveal-text">Ready to <br><span class="italic text-[#D4AF37]">Transform Your Hair?</span></h2>
+            <a href="#" class="inline-block bg-[#3C2A21] text-white px-16 py-6 text-xs uppercase tracking-[0.3em] font-bold hover:bg-[#D4AF37] transition-all duration-700 shadow-2xl">Book Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-32 pb-12 border-t border-stone-100">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-4 gap-16 mb-24">
+                <div class="col-span-1 lg:col-span-1">
+                    <h3 class="text-2xl font-serif font-bold mb-8 uppercase tracking-widest">L’ahairmpress</h3>
+                    <p class="text-stone-500 text-sm leading-loose max-w-xs">Defined by Grace. Driven by Health. High-end natural hair care and artistry.</p>
+                    <div class="mt-8 flex space-x-4">
+                        <a href="#" class="social-icon"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="#" class="social-icon"><i data-lucide="music" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="uppercase text-[10px] font-bold tracking-[0.3em] mb-10 text-[#D4AF37]">Contact</h4>
+                    <p class="text-sm text-stone-600 mb-6">Block F9, Arisekola Albarka complex, shop 198 close to bodija, Bodija, ojurin, Ibadan 200005, Oyo, Nigeria</p>
+                    <p class="text-sm text-stone-600">P: +2348104398529</p>
+                </div>
+                <div>
+                    <h4 class="uppercase text-[10px] font-bold tracking-[0.3em] mb-10 text-[#D4AF37]">Hours</h4>
+                    <div class="space-y-4 text-sm text-stone-600">
+                        <p>Tue - Sat: 9am - 7pm</p>
+                        <p class="italic text-[#D4AF37]">Sun: By Royal Appointment</p>
+                    </div>
+                </div>
+                <div class="flex flex-col">
+                    <h4 class="uppercase text-[10px] font-bold tracking-[0.3em] mb-10 text-[#D4AF37]">Stay Inspired</h4>
+                    <div class="flex border-b border-stone-200 pb-2">
+                        <input type="email" placeholder="Email Address" class="bg-transparent text-sm w-full outline-none">
+                        <button class="text-[#D4AF37]"><i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center text-[9px] uppercase tracking-[0.4em] text-stone-400">&copy; 2026 L’ahairmpress. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Concierge -->
+    <a href="https://wa.me/2348139132805" target="_blank" class="fixed bottom-10 right-10 z-[100] bg-[#25D366] text-white p-5 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center gap-3 group whatsapp-pulse">
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-700 text-xs font-bold whitespace-nowrap px-0 group-hover:px-2">Concierge</span>
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <!-- Mobile Persistent Book Button -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 p-4 bg-white/95 backdrop-blur-md border-t border-[#D4AF37]/20 shadow-2xl">
+        <a href="#" class="block w-full bg-[#D4AF37] text-white text-center py-4 uppercase tracking-[0.3em] text-xs font-bold shadow-lg">Book Ritual</a>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

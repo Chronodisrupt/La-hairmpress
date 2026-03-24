@@ -1,0 +1,207 @@
+:root {
+    --nude: #EED9C4;
+    --brown: #3C2A21;
+    --gold: #D4AF37;
+    --cream: #F9F6F2;
+    --black: #1A1A1A;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 0.01em;
+}
+
+h1, h2, h3, h4, .font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+/* 3D Viewer Styling */
+model-viewer {
+    background-color: transparent;
+    cursor: grab;
+}
+
+model-viewer:active {
+    cursor: grabbing;
+}
+
+/* Navbar styles on scroll */
+nav.scrolled {
+    background: rgba(249, 246, 242, 0.85);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    backdrop-filter: blur(20px);
+}
+
+/* Sexy Reveal Line */
+.luxury-line-small {
+    width: 60px;
+    height: 1px;
+    background: linear-gradient(to right, var(--gold), transparent);
+}
+
+/* Service Cards - Premium Feel */
+.service-card {
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    background: white;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 420px;
+    border: 1px solid rgba(212, 175, 55, 0.08);
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::after {
+    content: '';
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--brown);
+    z-index: 0;
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    opacity: 0;
+}
+
+.service-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 40px 80px rgba(60, 42, 33, 0.12);
+}
+
+.service-card:hover::after {
+    bottom: 0;
+    opacity: 1;
+}
+
+.service-card > * {
+    position: relative;
+    z-index: 10;
+}
+
+.service-card:hover h3, .service-card:hover p {
+    color: white;
+}
+
+.service-card:hover .service-icon {
+    color: var(--gold);
+    transform: scale(1.1) rotate(5deg);
+}
+
+.service-card:hover .service-link {
+    color: var(--gold);
+    border-color: var(--gold);
+}
+
+/* Product Cards */
+.product-visual {
+    background: #fdfcfb;
+    border: 1px solid rgba(0,0,0,0.02);
+}
+
+.product-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(60, 42, 33, 0.5);
+    backdrop-filter: blur(8px);
+    opacity: 0;
+    transition: all 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.product-card:hover .product-overlay {
+    opacity: 1;
+}
+
+/* Before/After Slider */
+.ba-slider-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    box-shadow: 0 50px 100px rgba(0,0,0,0.4);
+    border-radius: 4px;
+}
+
+.ba-image-after {
+    z-index: 2;
+    clip-path: inset(0 0 0 50%);
+}
+
+.ba-handle {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    height: 100%;
+    width: 2px;
+    background: var(--gold);
+    z-index: 3;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.ba-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 48px;
+    height: 48px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Animations */
+.fade-up {
+    opacity: 0;
+    transform: translateY(60px);
+}
+
+.scroll-reveal {
+    opacity: 0;
+}
+
+.whatsapp-pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+    70% { box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+.social-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(0,0,0,0.05);
+    border-radius: 50%;
+    transition: all 0.4s ease;
+}
+
+.social-icon:hover {
+    background: var(--gold);
+    color: white;
+    border-color: var(--gold);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--gold);
+}

@@ -1,0 +1,22 @@
+{
+  "brand": {
+    "name": "L’ahairmpress",
+    "tagline": "The Sovereignty of Your Crown",
+    "philosophy": "L’ahairmpress is not merely a salon; it is a sanctuary where ancestral wisdom meets modern opulence. We believe that natural hair is the ultimate expression of individual power—a crown that deserves nothing less than a royal standard of care."
+  },
+  "contacts": {
+    "address": "1022 Gilded Manor Way, Suite 400, The Heights, NY",
+    "phone": "+1 (555) L-EMPRESS",
+    "email": "concierge@lahairmpress.com",
+    "hours": {
+        "weekday": "Tuesday – Saturday: 9:00 AM – 7:00 PM",
+        "sunday": "By Royal Appointment Only"
+    }
+  },
+  "colors": {
+    "primary": "#D4AF37",
+    "secondary": "#EED9C4",
+    "background": "#F9F6F2",
+    "text": "#3C2A21"
+  }
+}
